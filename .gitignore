@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pth
+*.db
+*.sqlite3
+.env
+venv/
+env/
+.venv/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dataset (large file)
+fra_dataset.csv
